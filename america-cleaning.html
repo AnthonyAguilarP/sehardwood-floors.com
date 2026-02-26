@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional cleaning services for residential and commercial properties">
+    <title data-en="America's Cleaning Services LLC" data-es="America's Cleaning Services LLC">America's Cleaning Services LLC</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">
+                <img src="./logo.png" alt="America's Cleaning Services Logo" class="logo-image">
+                <span class="logo-text" data-en="America's Cleaning" data-es="Limpieza de América">America's Cleaning</span>
+            </div>
+            
+            <button class="hamburger-menu" id="hamburgerMenu" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="https://sehardwood-floors.com/" class="nav-link" data-en="Sehardwood Floors" data-es="Sehardwood Floors">Sehardwood Floors</a></li>
+                <li><a href="#home" class="nav-link" data-en="Home" data-es="Inicio">Home</a></li>
+                <li><a href="#services" class="nav-link" data-en="Services" data-es="Servicios">Services</a></li>
+                <li><a href="#gallery" class="nav-link" data-en="Gallery" data-es="Galería">Gallery</a></li>
+                <li><a href="#contact" class="nav-link" data-en="Contact" data-es="Contacto">Contact</a></li>
+                <li>
+                    <button class="lang-toggle" id="langToggle" aria-label="Toggle language">
+                        <span data-en="ES" data-es="EN">ES</span>
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Carousel -->
+    <section id="home" class="hero">
+        <div class="carousel-container">
+            <img id="carouselImage" src="./images/1.jpg" alt="Cleaning service showcase" class="carousel-image">
+            <div class="carousel-overlay"></div>
+            <div class="hero-content">
+                <h1 data-en="Professional Cleaning Services" data-es="Servicios de Limpieza Profesional">Professional Cleaning Services</h1>
+                <p class="hero-subtitle" data-en="Residential & Commercial" data-es="Residencial & Comercial">Residential & Commercial</p>
+                <button class="cta-button" data-en="Call Now" data-es="Llamar Ahora" onclick="window.location.href='tel:+19192924417'">Call Now</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 data-en="Our Services" data-es="Nuestros Servicios">Our Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">🏠</div>
+                    <h3 data-en="House Cleaning" data-es="Limpieza de Casas">House Cleaning</h3>
+                    <p data-en="Professional residential cleaning for your home" data-es="Limpieza residencial profesional para su hogar">Professional residential cleaning for your home</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🏢</div>
+                    <h3 data-en="Office Cleaning" data-es="Limpieza de Oficinas">Office Cleaning</h3>
+                    <p data-en="Expert commercial cleaning solutions" data-es="Soluciones profesionales de limpieza comercial">Expert commercial cleaning solutions</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">✨</div>
+                    <h3 data-en="Deep Cleaning" data-es="Limpieza Profunda">Deep Cleaning</h3>
+                    <p data-en="Thorough cleaning for every corner" data-es="Limpieza exhaustiva para cada rincón">Thorough cleaning for every corner</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🧹</div>
+                    <h3 data-en="Maintenance" data-es="Mantenimiento">Maintenance</h3>
+                    <p data-en="Regular maintenance plans for clean spaces" data-es="Planes de mantenimiento regular para espacios limpios">Regular maintenance plans for clean spaces</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Section -->
+    <section class="video-section">
+        <div class="container">
+            <h2 data-en="See Our Work" data-es="Vea Nuestro Trabajo">See Our Work</h2>
+            <div class="video-content-wrapper">
+                <div class="video-container">
+                    <video autoplay muted loop class="vertical-video" aria-label="Cleaning service demonstration">
+                        <source src="./videos/demo.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+                <div class="video-text-content">
+                    <img src="./logo.png" alt="America's Cleaning Services Logo" class="video-logo">
+                    <h3 data-en="America's Cleaning Services LLC" data-es="America's Cleaning Services LLC">America's Cleaning Services LLC</h3>
+                    <p data-en="Transform your space with our professional cleaning expertise. We deliver spotless results for homes and businesses, using eco-friendly products and proven techniques. Your satisfaction is our guarantee." data-es="Transforma tu espacio con nuestra experiencia profesional en limpieza. Entregamos resultados impecables para hogares y negocios, utilizando productos ecológicos y técnicas probadas. Tu satisfacción es nuestra garantía.">Transform your space with our professional cleaning expertise. We deliver spotless results for homes and businesses, using eco-friendly products and proven techniques. Your satisfaction is our guarantee.</p>
+                    <button class="cta-button-secondary" data-en="Learn More" data-es="Saber Más" onclick="document.getElementById('services').scrollIntoView({ behavior: 'smooth' })">Learn More</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2 data-en="Our Portfolio" data-es="Nuestro Portafolio">Our Portfolio</h2>
+            <div class="gallery-grid" id="galleryGrid">
+                <!-- Gallery items will be generated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section id="map" class="map-section">
+        <div class="container">
+            <h2 data-en="Our Location" data-es="Nuestra Ubicación">Our Location</h2>
+            <div class="map-container">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3177.3846566923337!2d-79.2398!3d36.1159!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89a4e5c5c5c5c5c5%3A0x5c5c5c5c5c5c5c5c!2sBurlington%2C%20NC!5e0!3m2!1sen!2sus!4v1234567890" 
+                    width="100%" 
+                    height="400" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+            <p class="location-info" data-en="Burlington, NC - United States" data-es="Burlington, NC - Estados Unidos">Burlington, NC - United States</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 data-en="Get in Touch" data-es="Contáctenos">Get in Touch</h2>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <h3 data-en="Phone" data-es="Teléfono">Phone</h3>
+                    <a href="tel:+19192924417" class="contact-link">+1 919-292-4417</a>
+                </div>
+                <div class="contact-item">
+                    <h3 data-en="Email" data-es="Correo">Email</h3>
+                    <a href="mailto:escobar.samuel4828@icloud.com" class="contact-link">Lopezperezhilda75@gmail.com</a>
+                </div>
+                <div class="contact-item">
+                    <h3 data-en="Follow Us" data-es="Síguenos">Follow Us</h3>
+                    <a href="https://www.facebook.com/people/Americas-Cleaning-Services-LLC/61588145443481/" target="_blank" rel="noopener noreferrer" class="social-link">Facebook</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p data-en="© 2025 America's Cleaning Services LLC. All rights reserved." data-es="© 2025 America's Cleaning Services LLC. Todos los derechos reservados.">© 2025 America's Cleaning Services LLC. All rights reserved.</p>
+            <p data-en="Professional cleaning solutions for your home and business" data-es="Soluciones profesionales de limpieza para su hogar y negocio">Professional cleaning solutions for your home and business</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
